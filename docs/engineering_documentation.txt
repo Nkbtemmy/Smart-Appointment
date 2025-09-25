@@ -1,0 +1,24 @@
+
+Engineering Project - Smart Appointment & Reminder Manager
+
+Objective:
+Develop a web application that allows small businesses to manage appointments, send automated reminders, and view engagement analytics.
+
+Scope:
+- Identify business problem: appointment no-shows, manual scheduling.
+- Needs analysis: users need calendar, reminders, role-based access, reporting.
+- Functional spec: auth, appointment CRUD, reminders, dashboard.
+- Technical spec: React + Vite frontend, Node.js + Express backend, Postgres DB, Dockerized.
+
+System design:
+- REST API server, relational DB, SPA frontend.
+- Data models: User, Appointment.
+- Prototype: frontend pages: Login, Dashboard (list & create).
+
+Testing:
+- Backend: unit tests with Jest & Supertest.
+- Frontend: component tests with Vitest / React Testing Library.
+- Integration tests: API flows and authentication.
+
+Deployment:
+- Docker Compose to run Postgres, backend and frontend.
